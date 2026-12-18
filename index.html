@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Jayasurya — Digital marketing professional specialising in meme marketing and influencer marketing. Founder of VadiveluMemes. Salem, Tamil Nadu.">
+<link rel="icon" href="data:,">
+<title>Jayasurya — Meme & Influencer Marketing</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,500;0,600;0,700;0,800;0,900;1,800;1,900&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#fffdf4; --ink:#16130a; --muted:#5c5644; --line:#16130a;
+  --yellow:#ffd21f; --yellow-soft:#fff0a6; --coral:#ff4d2e; --teal:#00a88a;
+  --card:#ffffff; --chip:#fff6cf;
+  --shadow:6px 6px 0 var(--ink);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#12100b; --ink:#fff8dd; --muted:#c9c0a3; --line:#fff8dd;
+    --yellow:#ffd21f; --yellow-soft:#3a320f; --coral:#ff6a4d; --teal:#2dd4bf;
+    --card:#1d1a12; --chip:#2a2517;
+    --shadow:6px 6px 0 rgba(0,0,0,.85);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{animation:none!important;transition:none!important} }
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:"Archivo",system-ui,-apple-system,"Segoe UI",sans-serif;
+  line-height:1.55; -webkit-font-smoothing:antialiased;
+  padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+  overflow-x:hidden;
+}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.mono{font-family:"IBM Plex Mono",ui-monospace,monospace}
+
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:2px solid var(--line)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:60px}
+.brand{font-weight:900;font-size:1.05rem;letter-spacing:-.02em;text-decoration:none;display:flex;align-items:center;gap:10px;padding:8px 0}
+.brand .dot{width:14px;height:14px;background:var(--coral);border:2px solid var(--line);border-radius:50%;flex:none}
+.nav-links{display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end}
+.nav-links a{text-decoration:none;font-weight:700;font-size:.9rem;padding:10px 12px;border-radius:999px}
+.nav-links a:hover{background:var(--yellow);color:#16130a}
+@media(max-width:640px){ .nav-links a{padding:10px 8px;font-size:.85rem} .brand span.name{display:none} }
+
+/* hero */
+.hero{padding:56px 0 44px;position:relative}
+.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:36px;align-items:center}
+@media(max-width:860px){ .hero-grid{grid-template-columns:1fr} .hero{padding:36px 0 32px} }
+.eyebrow{display:inline-flex;align-items:center;gap:8px;background:var(--ink);color:var(--bg);font-family:"IBM Plex Mono",monospace;font-size:.78rem;font-weight:600;letter-spacing:.04em;padding:7px 12px;border-radius:999px}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--teal);display:inline-block}
+h1{font-size:clamp(2.6rem,7.5vw,5.2rem);line-height:.98;letter-spacing:-.035em;font-weight:900;margin:20px 0 18px}
+h1 .hl{background:var(--yellow);color:#16130a;padding:0 .12em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+h1 .outline{color:transparent;-webkit-text-stroke:2px var(--ink)}
+.lede{font-size:clamp(1.05rem,2.4vw,1.25rem);color:var(--muted);max-width:36em;margin:0 0 26px;font-weight:500}
+.lede strong{color:var(--ink)}
+.cta-row{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:12px 20px;border:2px solid var(--line);border-radius:999px;font-weight:800;text-decoration:none;font-size:.98rem;transition:transform .15s ease, box-shadow .15s ease;background:var(--card)}
+.btn.primary{background:var(--coral);color:#fff;box-shadow:4px 4px 0 var(--line)}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--line)}
+.btn:active{transform:translate(0,0);box-shadow:2px 2px 0 var(--line)}
+.hero-meta{margin-top:22px;font-family:"IBM Plex Mono",monospace;font-size:.85rem;color:var(--muted);display:flex;gap:18px;flex-wrap:wrap}
+
+/* phone mock */
+.phone{background:var(--card);border:2.5px solid var(--line);border-radius:28px;box-shadow:var(--shadow);padding:18px;transform:rotate(2deg);max-width:360px;justify-self:center;width:100%}
+.phone-head{display:flex;align-items:center;gap:12px;padding-bottom:14px;border-bottom:2px dashed color-mix(in srgb,var(--ink) 25%,transparent)}
+.avatar{width:52px;height:52px;border-radius:50%;background:var(--yellow);border:2.5px solid var(--line);display:grid;place-items:center;font-weight:900;font-size:1.3rem;color:#16130a;flex:none}
+.phone-head .handle{font-weight:900;font-size:1.05rem;display:flex;align-items:center;gap:6px}
+.verified{width:17px;height:17px;flex:none}
+.phone-head .sub{color:var(--muted);font-size:.85rem;font-weight:600}
+.phone-stats{display:grid;grid-template-columns:repeat(3,1fr);text-align:center;padding:16px 0 6px;gap:8px}
+.phone-stats b{font-size:1.25rem;display:block;letter-spacing:-.02em}
+.phone-stats span{font-size:.75rem;color:var(--muted);font-weight:700;text-transform:uppercase;letter-spacing:.06em}
+.meme-card{margin-top:14px;background:var(--yellow-soft);border:2px solid var(--line);border-radius:16px;padding:16px}
+.meme-card p{margin:0;font-weight:800;font-size:1.02rem;line-height:1.35}
+.meme-card .tag{margin-top:10px;font-family:"IBM Plex Mono",monospace;font-size:.75rem;color:var(--muted)}
+.phone-actions{display:flex;gap:10px;margin-top:16px}
+.phone-actions a{flex:1;text-align:center;text-decoration:none;font-weight:800;padding:12px;border:2px solid var(--line);border-radius:12px;min-height:48px;display:grid;place-items:center}
+.phone-actions a.follow{background:var(--ink);color:var(--bg)}
+
+/* stats strip */
+.stats{border-top:2px solid var(--line);border-bottom:2px solid var(--line);background:var(--yellow);color:#16130a}
+.stats-in{display:grid;grid-template-columns:repeat(4,1fr)}
+.stat{padding:22px 18px;border-right:2px solid #16130a}
+.stat:last-child{border-right:0}
+.stat b{font-size:clamp(1.7rem,4vw,2.5rem);font-weight:900;letter-spacing:-.03em;display:block;line-height:1}
+.stat span{font-weight:700;font-size:.88rem}
+@media(max-width:720px){ .stats-in{grid-template-columns:1fr 1fr} .stat:nth-child(2){border-right:0} .stat:nth-child(1),.stat:nth-child(2){border-bottom:2px solid #16130a} }
+
+section{padding:64px 0}
+@media(max-width:640px){ section{padding:44px 0} }
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:28px}
+h2{font-size:clamp(1.9rem,4.5vw,2.8rem);font-weight:900;letter-spacing:-.03em;margin:0;line-height:1.05}
+.sec-head p{color:var(--muted);font-weight:600;margin:0;max-width:30em}
+
+/* services */
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+@media(max-width:900px){ .services{grid-template-columns:1fr 1fr} }
+@media(max-width:580px){ .services{grid-template-columns:1fr} }
+.svc{background:var(--card);border:2px solid var(--line);border-radius:20px;padding:24px;box-shadow:4px 4px 0 var(--line);transition:transform .15s ease}
+.svc:hover{transform:translateY(-4px) rotate(-.4deg)}
+.svc .num{font-family:"IBM Plex Mono",monospace;font-weight:600;font-size:.8rem;background:var(--chip);border:1.5px solid var(--line);border-radius:999px;padding:3px 10px;display:inline-block}
+.svc h3{font-size:1.3rem;font-weight:900;letter-spacing:-.02em;margin:14px 0 8px}
+.svc p{color:var(--muted);margin:0;font-weight:500}
+.svc.feature{background:var(--ink);color:var(--bg)}
+.svc.feature p{color:color-mix(in srgb,var(--bg) 75%,transparent)}
+.svc.feature .num{background:var(--yellow);color:#16130a;border-color:var(--yellow)}
+
+/* brands */
+.brands-sec{background:var(--ink);color:var(--bg)}
+.brands-sec .sec-head p{color:color-mix(in srgb,var(--bg) 70%,transparent)}
+.brand-grid{display:flex;flex-wrap:wrap;gap:12px}
+.brand-chip{border:2px solid color-mix(in srgb,var(--bg) 55%,transparent);border-radius:999px;padding:12px 22px;font-weight:800;font-size:1.05rem;transition:all .15s ease;cursor:default}
+.brand-chip:hover{background:var(--yellow);color:#16130a;border-color:var(--yellow);transform:rotate(-2deg) scale(1.04)}
+.brands-note{margin-top:24px;color:color-mix(in srgb,var(--bg) 70%,transparent);font-weight:600;max-width:46em}
+
+/* timeline */
+.timeline{border-left:3px solid var(--line);margin-left:8px;padding-left:0;list-style:none}
+.tl-item{position:relative;padding:0 0 34px 34px}
+.tl-item:last-child{padding-bottom:4px}
+.tl-item::before{content:"";position:absolute;left:-11px;top:6px;width:17px;height:17px;border-radius:50%;background:var(--yellow);border:3px solid var(--line)}
+.tl-item.now::before{background:var(--coral)}
+.tl-when{font-family:"IBM Plex Mono",monospace;font-weight:600;font-size:.82rem;color:var(--coral)}
+.tl-item h3{font-size:1.35rem;font-weight:900;letter-spacing:-.02em;margin:4px 0 2px}
+.tl-org{font-weight:800;color:var(--muted)}
+.tl-item p{color:var(--muted);margin:8px 0 0;max-width:44em;font-weight:500}
+
+/* skills */
+.skills{display:flex;flex-wrap:wrap;gap:10px}
+.skill{background:var(--chip);border:2px solid var(--line);border-radius:999px;padding:10px 18px;font-weight:700;font-size:.95rem}
+.skill.hot{background:var(--yellow);color:#16130a}
+.two-col{display:grid;grid-template-columns:1.4fr .6fr;gap:36px;align-items:start}
+@media(max-width:860px){ .two-col{grid-template-columns:1fr} }
+.fact-card{background:var(--card);border:2px solid var(--line);border-radius:20px;padding:24px;box-shadow:4px 4px 0 var(--line)}
+.fact-card h3{margin:0 0 14px;font-size:1.1rem;font-weight:900}
+.fact{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-top:1.5px dashed color-mix(in srgb,var(--ink) 25%,transparent);font-weight:600}
+.fact:first-of-type{border-top:0}
+.fact span{color:var(--muted)}
+.fact b{text-align:right}
+
+/* contact */
+.contact{background:var(--yellow);color:#16130a;border-top:2px solid var(--line)}
+.contact h2{font-size:clamp(2.2rem,6vw,3.8rem)}
+.contact p{font-weight:600;max-width:38em;font-size:1.08rem}
+.contact-links{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:30px}
+@media(max-width:640px){ .contact-links{grid-template-columns:1fr} }
+.c-link{display:flex;align-items:center;justify-content:space-between;gap:12px;background:#fffdf4;color:#16130a;border:2.5px solid #16130a;border-radius:18px;padding:18px 20px;text-decoration:none;box-shadow:5px 5px 0 #16130a;transition:transform .15s ease;min-height:64px}
+.c-link:hover{transform:translate(-2px,-2px)}
+.c-link small{display:block;font-family:"IBM Plex Mono",monospace;font-size:.75rem;font-weight:600;color:#5c5644;text-transform:uppercase;letter-spacing:.06em}
+.c-link b{font-size:1.08rem;word-break:break-all}
+.c-link .arrow{font-size:1.4rem;font-weight:900;flex:none}
+.copy-row{margin-top:18px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.copy-btn{background:#16130a;color:#fffdf4;border:2px solid #16130a;border-radius:999px;padding:12px 20px;font-weight:800;font-family:inherit;font-size:.95rem;cursor:pointer;min-height:48px}
+.copy-msg{font-weight:800}
+footer{padding:26px 0 calc(26px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));background:var(--yellow);color:#16130a;border-top:2px dashed rgba(22,19,10,.4)}
+footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-weight:700;font-size:.9rem}
+/* Content is always visible; reveal is a no-op enhancement hook. */
+.reveal{opacity:1}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap nav-in">
+    <a class="brand" href="#top"><span class="dot"></span><span class="name">Jayasurya</span></a>
+    <div class="nav-links">
+      <a href="#services">Services</a>
+      <a href="#brands">Brands</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow"><i></i> SALEM, TAMIL NADU · SINCE 2015</span>
+      <h1>Memes that <span class="hl">move</span> markets.<br><span class="outline">Influence</span> that converts.</h1>
+      <p class="lede">I'm <strong>Jayasurya</strong> — a digital marketing professional with <strong>11 years of industry experience</strong>, specialising in <strong>meme marketing</strong> and <strong>influencer marketing</strong> for Tamil-speaking audiences. Founder of <strong>VadiveluMemes</strong>, one of Tamil Instagram's biggest entertainment communities.</p>
+      <div class="cta-row">
+        <a class="btn primary" href="#contact">Work with me →</a>
+        <a class="btn" href="https://www.instagram.com/vadivelumemes/" target="_blank" rel="noopener">@vadivelumemes</a>
+      </div>
+      <div class="hero-meta">
+        <span>★ Verified page</span>
+        <span>Tamil · English</span>
+        <span>Film · OTT · Brand campaigns</span>
+      </div>
+    </div>
+
+    <div class="phone" aria-label="VadiveluMemes Instagram summary">
+      <div class="phone-head">
+        <div class="avatar">V</div>
+        <div>
+          <div class="handle">vadivelumemes
+            <svg class="verified" viewBox="0 0 24 24" aria-label="Verified account" role="img"><path fill="#0095f6" d="M12 1.8l2.5 2 3.1-.5 1.1 3 3 1.1-.5 3.1 2 2.5-2 2.5.5 3.1-3 1.1-1.1 3-3.1-.5-2.5 2-2.5-2-3.1.5-1.1-3-3-1.1.5-3.1-2-2.5 2-2.5-.5-3.1 3-1.1 1.1-3 3.1.5z"/><path fill="#fff" d="M10.6 15.6l-3-3 1.4-1.4 1.6 1.6 4.4-4.4 1.4 1.4z"/></svg>
+          </div>
+          <div class="sub">Tamil digital entertainment community</div>
+        </div>
+      </div>
+      <div class="phone-stats">
+        <div><b>44,700+</b><span>Posts</span></div>
+        <div><b>~990K</b><span>Followers</span></div>
+        <div><b>2017</b><span>Founded</span></div>
+      </div>
+      <div class="meme-card">
+        <p>“Brand message-a meme-a sollu… audience-e share panniduvaanga.”</p>
+        <div class="tag">— THE VADIVELUMEMES PLAYBOOK</div>
+      </div>
+      <div class="phone-actions">
+        <a class="follow" href="https://www.instagram.com/vadivelumemes/" target="_blank" rel="noopener">Follow page</a>
+        <a href="https://www.instagram.com/jayasurya_offl/" target="_blank" rel="noopener">@jayasurya_offl</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="stats">
+  <div class="wrap stats-in">
+    <div class="stat"><b>11 yrs</b><span>Industry experience</span></div>
+    <div class="stat"><b>1M+</b><span>Community reach*</span></div>
+    <div class="stat"><b>44,700+</b><span>Posts published</span></div>
+    <div class="stat"><b>10+</b><span>Major brand collabs</span></div>
+  </div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <h2>What I do</h2>
+      <p>Campaigns built for how Tamil audiences actually scroll, laugh, and share.</p>
+    </div>
+    <div class="services">
+      <article class="svc feature reveal">
+        <span class="num">01 · SIGNATURE</span>
+        <h3>Meme Marketing</h3>
+        <p>Viral, culturally-rooted meme content that carries your brand message further than any ad — powered by the VadiveluMemes community built since 2017.</p>
+      </article>
+      <article class="svc reveal">
+        <span class="num">02</span>
+        <h3>Influencer Marketing</h3>
+        <p>Influencer collaborations planned end-to-end — right creators, right brief, content that feels native instead of sponsored.</p>
+      </article>
+      <article class="svc reveal">
+        <span class="num">03</span>
+        <h3>Brand Campaigns</h3>
+        <p>Campaign planning and execution for launches and promotions, from concept and content strategy to go-live and analytics.</p>
+      </article>
+      <article class="svc reveal">
+        <span class="num">04</span>
+        <h3>Film & OTT Promotions</h3>
+        <p>Promotional campaigns for theatrical film releases and OTT premieres — trailers, release-week buzz, and audience conversation.</p>
+      </article>
+      <article class="svc reveal">
+        <span class="num">05</span>
+        <h3>Social Media Strategy</h3>
+        <p>Content strategy, audience growth, and community building across Meta platforms, with Tamil–English copywriting that lands.</p>
+      </article>
+      <article class="svc reveal">
+        <span class="num">06</span>
+        <h3>Digital Advertising</h3>
+        <p>Social ads and user acquisition for Tamil-speaking audiences, managed through Meta Business Suite with data-backed iteration.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="brands-sec" id="brands">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <h2>Brands I've<br>worked with</h2>
+      <p>Collaborations and promotional campaigns across streaming, tech, food, fashion, telecom, and sport.</p>
+    </div>
+    <div class="brand-grid reveal">
+      <span class="brand-chip">Amazon Prime Video</span>
+      <span class="brand-chip">Netflix</span>
+      <span class="brand-chip">Hotstar</span>
+      <span class="brand-chip">Aha Tamil</span>
+      <span class="brand-chip">Xiaomi</span>
+      <span class="brand-chip">Tata</span>
+      <span class="brand-chip">Jio</span>
+      <span class="brand-chip">Zomato</span>
+      <span class="brand-chip">Myntra</span>
+      <span class="brand-chip">IPL</span>
+    </div>
+    <p class="brands-note reveal">Plus theatrical film releases, OTT premieres, independent films, and local Tamil Nadu brands — including Smoke Hub BBQ.</p>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <h2>Experience</h2>
+      <p>Eleven years across entertainment, growth, and brand marketing — always centred on the Tamil audience.</p>
+    </div>
+    <ol class="timeline">
+      <li class="tl-item now reveal">
+        <div class="tl-when">2017 — PRESENT</div>
+        <h3>Founder, VadiveluMemes</h3>
+        <div class="tl-org">Tamil digital entertainment community · Instagram</div>
+        <p>Built and run a verified community of ~990K followers (1M+ reach) with 44,700+ posts. The page doubles as a launchpad for brand collaborations, film promotions, and OTT premiere campaigns.</p>
+      </li>
+      <li class="tl-item now reveal">
+        <div class="tl-when">2015 — PRESENT</div>
+        <h3>Freelance Digital Marketer & Consultant</h3>
+        <div class="tl-org">Tamil Nadu</div>
+        <p>Marketing support for clients including Smoke Hub BBQ, independent films, OTT platforms, and local brands — strategy, content, ads, and influencer tie-ups.</p>
+      </li>
+      <li class="tl-item reveal">
+        <div class="tl-when">2019 — 2020</div>
+        <h3>User Growth Operation Manager</h3>
+        <div class="tl-org">Giantview</div>
+        <p>Led user acquisition for Tamil-speaking audiences through meme-led marketing, social advertising, and influencer collaborations.</p>
+      </li>
+      <li class="tl-item reveal">
+        <div class="tl-when">2015 — 2019</div>
+        <h3>Social Media Manager</h3>
+        <div class="tl-org">Luxe Entertainment</div>
+        <p>Social media for celebrity and entertainment event promotions — where the entertainment-marketing journey began.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section id="skills" style="padding-top:0">
+  <div class="wrap two-col">
+    <div class="reveal">
+      <div class="sec-head" style="margin-bottom:20px"><h2>Core skills</h2></div>
+      <div class="skills">
+        <span class="skill hot">Meme Marketing & Viral Content</span>
+        <span class="skill hot">Influencer Marketing & Collaborations</span>
+        <span class="skill">Digital Marketing & Social Media Strategy</span>
+        <span class="skill">Brand Campaign Planning & Execution</span>
+        <span class="skill">Content Strategy</span>
+        <span class="skill">Audience Growth & Community Building</span>
+        <span class="skill">Digital Advertising · Meta Platforms</span>
+        <span class="skill">Social Media Analytics</span>
+        <span class="skill">Tamil–English Copywriting</span>
+        <span class="skill">Meta Business Suite</span>
+        <span class="skill">Buffer</span>
+      </div>
+    </div>
+    <aside class="fact-card reveal">
+      <h3>Quick facts</h3>
+      <div class="fact"><span>Based in</span><b>Salem, Tamil Nadu</b></div>
+      <div class="fact"><span>Experience</span><b>11 years · since 2015</b></div>
+      <div class="fact"><span>Education</span><b>B.A. English, Annamalai University (2020)</b></div>
+      <div class="fact"><span>Languages</span><b>Tamil (native) · English (proficient)</b></div>
+      <div class="fact"><span>GitHub</span><b>jayasurya-offl</b></div>
+    </aside>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2 class="reveal">Let's make your<br>brand go viral.</h2>
+    <p class="reveal">Film release, OTT premiere, product launch, or a campaign that needs Tamil internet energy — reach out and let's plan it.</p>
+    <div class="contact-links reveal">
+      <a class="c-link" href="mailto:jayasurya30996@gmail.com">
+        <span><small>Email</small><b>jayasurya30996@gmail.com</b></span><span class="arrow">↗</span>
+      </a>
+      <a class="c-link" href="https://www.instagram.com/vadivelumemes/" target="_blank" rel="noopener">
+        <span><small>Instagram · Page</small><b>@vadivelumemes</b></span><span class="arrow">↗</span>
+      </a>
+      <a class="c-link" href="https://www.instagram.com/jayasurya_offl/" target="_blank" rel="noopener">
+        <span><small>Instagram · Personal</small><b>@jayasurya_offl</b></span><span class="arrow">↗</span>
+      </a>
+      <a class="c-link" href="https://github.com/jayasurya-offl" target="_blank" rel="noopener">
+        <span><small>GitHub</small><b>github.com/jayasurya-offl</b></span><span class="arrow">↗</span>
+      </a>
+    </div>
+    <div class="copy-row">
+      <button class="copy-btn" id="copyEmail" type="button">Copy email address</button>
+      <span class="copy-msg" id="copyMsg" role="status" aria-live="polite"></span>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="year"></span> Jayasurya · Salem, Tamil Nadu</span>
+    <span>*1M+ per résumé; ~990K followers at last check.</span>
+  </div>
+</footer>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+
+var copyBtn = document.getElementById('copyEmail');
+var copyMsg = document.getElementById('copyMsg');
+copyBtn.addEventListener('click', function () {
+  var email = 'jayasurya30996@gmail.com';
+  function done(ok) {
+    copyMsg.textContent = ok ? 'Copied ✓' : email;
+    setTimeout(function () { copyMsg.textContent = ''; }, 3000);
+  }
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(email).then(function(){done(true);}, function(){done(false);});
+  } else {
+    var ta = document.createElement('textarea');
+    ta.value = email; document.body.appendChild(ta); ta.select();
+    try { done(document.execCommand('copy')); } catch (e) { done(false); }
+    document.body.removeChild(ta);
+  }
+});
+
+if ('IntersectionObserver' in window) {
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (en) {
+      if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
+    });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
+} else {
+  document.querySelectorAll('.reveal').forEach(function (el) { el.classList.add('in'); });
+}
+</script>
+</body>
+</html>
